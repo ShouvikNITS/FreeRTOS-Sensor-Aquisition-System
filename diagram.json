@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "author": "Industrial DAQ Project",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "board-esp32-devkit-c-v4",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {}
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "temp",
+      "top": -100,
+      "left": 300,
+      "attrs": { "value": "0" }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "pressure",
+      "top": 50,
+      "left": 300,
+      "attrs": { "value": "0" }
+    },
+    {
+      "type": "wokwi-potentiometer",
+      "id": "vibration",
+      "top": 200,
+      "left": 300,
+      "attrs": { "value": "0" }
+    }
+  ],
+  "connections": [
+    ["temp:VCC", "esp:3V3", "red", []],
+    ["temp:GND", "esp:GND.1", "black", []],
+    ["temp:SIG", "esp:34", "green", []],
+
+    ["pressure:VCC", "esp:3V3", "red", []],
+    ["pressure:GND", "esp:GND.1", "black", []],
+    ["pressure:SIG", "esp:35", "green", []],
+
+    ["vibration:VCC", "esp:3V3", "red", []],
+    ["vibration:GND", "esp:GND.1", "black", []],
+    ["vibration:SIG", "esp:32", "green", []]
+  ],
+  "dependencies": {}
+}

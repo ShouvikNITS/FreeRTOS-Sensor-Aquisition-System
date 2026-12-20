@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware = "build/industrial_daq.bin"
+elf = "build/industrial_daq.elf"
